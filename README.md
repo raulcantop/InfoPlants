@@ -1,5 +1,43 @@
-# Vue 3 + Vite
+# 🌿 InfoPlants - Cuidado de plantas (Vue)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Web hecha con **Vue 3 + Vite** para el trabajo por parejas de Desarrollo Web en Entorno Cliente.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Pareja
+
+- Raúl Canto Peño
+- _(nombre del compañero/a)_
+
+## Tema
+
+Una web para llevar el cuidado y el riego de las plantas de casa.
+
+## Qué hace
+
+- Añadir plantas indicando nombre, tipo y cada cuántos días hay que regarlas (el nombre es obligatorio).
+- Marcar una planta como regada (se guarda la fecha de hoy).
+- Avisar de qué plantas necesitan agua y mostrar cuántas son.
+- Eliminar plantas.
+- Guardar las plantas en `localStorage` para que no se pierdan al recargar.
+
+## Componentes
+
+| Componente | Qué hace |
+| --- | --- |
+| `Header.vue` | Cabecera de la web |
+| `PlantForm.vue` | Formulario para registrar plantas |
+| `PlantList.vue` | Recorre el array de plantas con `v-for` |
+| `PlantCard.vue` | Información de cada planta y botones de regar / eliminar |
+| `WateringStats.vue` | Estadísticas de riego |
+
+## Cómo arrancarla
+
+```bash
+npm install
+npm run dev
+```
+
+Y abrir la dirección que sale en la terminal (normalmente http://localhost:5173).
+
+## Captura de pantalla
+
+_(Añadir aquí la captura: guardarla como `captura.png` en la raíz y poner `![Captura](captura.png)`)_

@@ -1,2 +1,208 @@
-/* Estilos de la web (se completan más adelante) */
-body { font-family: Arial, sans-serif; margin: 0; }
+/* ===== Estilos propios de la web de plantas ===== */
+
+/* Colores de la web */
+:root {
+  --fondo: #f3f7f0;
+  --verde: #2f7d4f;
+  --verde-claro: #d9ead3;
+  --azul: #3b82c4;
+  --texto: #1f2d24;
+  --gris: #6b7b70;
+  --rojo: #c0392b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+/* Cabecera */
+.header {
+  background-color: var(--verde);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.header p {
+  margin: 8px 0 0 0;
+  opacity: 0.9;
+}
+
+/* Parte principal */
+main {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Formulario */
+.formulario {
+  background-color: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: fit-content;
+}
+
+.formulario h2 {
+  margin: 0 0 10px 0;
+  color: var(--verde);
+}
+
+label {
+  font-size: 0.9rem;
+  color: var(--gris);
+}
+
+input,
+select {
+  padding: 9px;
+  border: 1px solid #c5d3c8;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--verde);
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button.borrar {
+  background-color: var(--rojo);
+}
+
+.error {
+  color: var(--rojo);
+  text-align: center;
+  margin: 5px 0;
+}
+
+/* Estadísticas */
+.estadisticas {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dato {
+  flex: 1;
+  background-color: white;
+  border-radius: 14px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.numero {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.dato.azul .numero {
+  color: var(--azul);
+}
+
+.dato.verde .numero {
+  color: var(--verde);
+}
+
+/* Lista de plantas */
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: white;
+  border-radius: 14px;
+  padding: 18px;
+  border-left: 6px solid var(--verde);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Las plantas que necesitan agua salen con borde y fondo azul */
+.tarjeta.sed {
+  border-left-color: var(--azul);
+  background-color: #eaf3fb;
+}
+
+.tarjeta h3 {
+  margin: 0;
+}
+
+.tarjeta p {
+  margin: 6px 0;
+  color: var(--gris);
+}
+
+.tarjeta .tipo {
+  display: inline-block;
+  background-color: var(--verde-claro);
+  color: var(--verde);
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+}
+
+.aviso {
+  color: var(--azul) !important;
+  font-weight: bold;
+}
+
+.ok {
+  color: var(--verde) !important;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.vacio {
+  text-align: center;
+  color: var(--gris);
+  font-size: 1.1rem;
+}
+
+/* Diseño para móvil */
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .estadisticas {
+    flex-direction: column;
+  }
+}
