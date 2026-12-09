@@ -29,6 +29,10 @@ Una web para llevar el cuidado y el riego de las plantas de casa.
 | `PlantCard.vue` | Información de cada planta y botones de regar / eliminar |
 | `WateringStats.vue` | Estadísticas de riego |
 
+## Web publicada
+
+🌐 **https://info-plants.vercel.app**
+
 ## Cómo arrancarla
 
 ```bash
@@ -40,4 +44,4 @@ Y abrir la dirección que sale en la terminal (normalmente http://localhost:5173
 
 ## Captura de pantalla
 
-_(Añadir aquí la captura: guardarla como `captura.png` en la raíz y poner `![Captura](captura.png)`)_
+![Captura de la web](captura.webp)
