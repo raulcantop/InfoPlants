@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import Header from './components/Header.vue'
 import PlantList from './components/PlantList.vue'
+import PlantForm from './components/PlantForm.vue'
 
 // Devuelve la fecha de hace X días (para los datos de ejemplo)
 function haceDias(dias) {
@@ -16,6 +17,15 @@ const plantas = ref([
   { id: 2, nombre: 'Cactus', tipo: 'Suculenta', frecuencia: 14, ultimoRiego: haceDias(20) },
   { id: 3, nombre: 'Albahaca', tipo: 'Aromática', frecuencia: 2, ultimoRiego: haceDias(3) },
 ])
+
+// Añade la planta que llega desde el formulario
+function agregarPlanta(nuevaPlanta) {
+  plantas.value.push({
+    ...nuevaPlanta,
+    id: Date.now(), // id único
+    ultimoRiego: new Date().toISOString(), // al añadirla contamos que se acaba de regar
+  })
+}
 
 // Pone la fecha de hoy como último riego de la planta
 function regarPlanta(id) {
@@ -32,6 +42,7 @@ function eliminarPlanta(id) {
 <template>
   <Header />
   <main>
+    <PlantForm @agregar="agregarPlanta" />
     <PlantList :plantas="plantas" @regar="regarPlanta" @eliminar="eliminarPlanta" />
   </main>
 </template>
